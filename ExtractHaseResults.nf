@@ -5,7 +5,6 @@ def helpmessage() {
 log.info"""
 
 HASE output analyzer v${workflow.manifest.version}
-==============================================
 Pipeline for parallelized extraction and filtering of the raw HASE results.
 
 This pipeline is used to extract subsets of results from the HASE results (numerous large .parquet files).
@@ -58,7 +57,6 @@ SnpRef = Channel.fromPath(params.SnpRef)
 
 log.info """=======================================================
 HASE output analyzer v${workflow.manifest.version}"
-======================================================="""
 def summary = [:]
 summary['Pipeline Version']                         = workflow.manifest.version
 summary['Current user']                             = "$USER"
